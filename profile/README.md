@@ -9,7 +9,7 @@ Housing Intelligence Canada is an independent Canadian housing intelligence init
 ## Current focus
 
 - Kelowna Housing Intelligence Report 2026
-- Public-data source inventory
+- Public data source inventory
 - Housing Return on Investment, or HROI
 - Future civic housing dashboards
 - Long-term Housing Capacity Optimization AI research
